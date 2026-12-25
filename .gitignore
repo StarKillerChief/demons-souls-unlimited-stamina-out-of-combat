@@ -1,0 +1,9 @@
+__pycache__/
+*.zip
+# built mods hold parts of the game: never commit them
+*.dcx
+*.sdat
+*.luabnd
+*.parambnd
+PS3_GAME/
+python/
