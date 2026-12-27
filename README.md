@@ -52,7 +52,7 @@ Choose *More info*, then *Run anyway*. That is its usual notice for files withou
 <details>
 <summary><b>With the Demon's Souls Mod Manager</b></summary>
 
-The next version of our [Mod Manager](https://github.com/StarKillerChief/demons-souls-mod-manager) lists this mod and installs it with one button. `Unlimited-Stamina-Mod-Manager.zip`, also in the Releases, is the file it uses. It holds only the differences: the mod is built on your PC from your own game. It does not work by itself in Soulbrandt.
+Our [Mod Manager](https://github.com/StarKillerChief/demons-souls-mod-manager) lists this mod and installs it with one button. `Unlimited-Stamina-Mod-Manager.zip`, also in the Releases, is the file it uses. It holds only the differences: the mod is built on your PC from your own game. It does not work by itself in Soulbrandt.
 
 </details>
 
@@ -77,7 +77,7 @@ In the game (Soulbrandt 0.2.2, 30 frames a second), a sprint of about 5 seconds 
 
 With an enemy fighting you, a roll cost 20 points and an attack 25, the same as without the mod. After getting away from that enemy, running was free again.
 
-**Seamless Co-op:** use version 1.0.1 or later, the same for everyone; 1.0.0 could break dying and boss life bars for whoever hosts. Running is free only if every player has the mod and nobody is in a fight.
+**Seamless Co-op:** use version 1.0.1 or later, the same for everyone; 1.0.0 breaks it (a dead player stays down, with no message). The fix was tested in the game with the co-op script changes put in by hand: dying and coming back works in the Palace, the Tower of Latria and the Shrine of Storms. Running is free only if every player has the mod and nobody is in a fight.
 
 **Not tested yet:** a real co-op session with two players, bosses other than Phalanx, every area of the game, other frame rates, a whole playthrough, and mods other than ours.
 

@@ -52,7 +52,7 @@ Clique em *Mais informações* e depois em *Executar assim mesmo*. É o aviso co
 <details>
 <summary><b>Com o Demon's Souls Mod Manager</b></summary>
 
-A próxima versão do nosso [Mod Manager](https://github.com/StarKillerChief/demons-souls-mod-manager) mostra este mod e instala com um botão. O `Unlimited-Stamina-Mod-Manager.zip`, também nas Releases, é o arquivo que ele usa. Traz só as diferenças: o mod é montado no seu PC a partir do seu próprio jogo. Sozinho, ele não funciona no Soulbrandt.
+O nosso [Mod Manager](https://github.com/StarKillerChief/demons-souls-mod-manager) mostra este mod e instala com um botão. O `Unlimited-Stamina-Mod-Manager.zip`, também nas Releases, é o arquivo que ele usa. Traz só as diferenças: o mod é montado no seu PC a partir do seu próprio jogo. Sozinho, ele não funciona no Soulbrandt.
 
 </details>
 
@@ -77,7 +77,7 @@ No jogo (Soulbrandt 0.2.2, 30 quadros por segundo), cada teste com cerca de 5 se
 
 Com um inimigo lutando, rolar gastou 20 pontos e atacar gastou 25, igual ao jogo sem o mod. Depois de se afastar dele, correr voltou a ficar livre.
 
-**Seamless Co-op:** use a versão 1.0.1 ou mais nova, a mesma para todos; a 1.0.0 podia quebrar a morte e a barra de vida dos chefes para quem hospeda. Correr só fica livre se todos os jogadores tiverem o mod e ninguém estiver em luta.
+**Seamless Co-op:** use a versão 1.0.1 ou mais nova, a mesma para todos; a 1.0.0 quebra o co-op (quem morre fica caído, sem mensagem). O conserto foi testado no jogo com as mudanças do co-op colocadas à mão nos scripts: morrer e voltar funciona no Palácio, na Torre de Latria e no Santuário das Tempestades. Correr só fica livre se todos os jogadores tiverem o mod e ninguém estiver em luta.
 
 **Ainda não testado:** uma sessão real de co-op com dois jogadores, outros chefes além do Phalanx, todas as áreas do jogo, outras taxas de quadros, um jogo inteiro do começo ao fim, e mods que não são nossos.
 
