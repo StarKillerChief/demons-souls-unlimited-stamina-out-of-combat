@@ -36,7 +36,7 @@
 
 **Você precisa** do Soulbrandt 0.2.0 ou mais novo, já preparado com a sua própria cópia da versão americana do jogo (BLUS30443). Mais nada.
 
-1. Baixe o `Unlimited-Stamina-Out-of-Combat-1.0.0.zip` em [Releases](../../releases/latest) e extraia **o zip inteiro**, de preferência na pasta onde está o `Soulbrandt.exe`.
+1. Baixe o `Unlimited-Stamina-Out-of-Combat-1.0.1.zip` em [Releases](../../releases/latest) e extraia **o zip inteiro**, de preferência na pasta onde está o `Soulbrandt.exe`.
 2. Feche o Soulbrandt.
 3. Abra a pasta `Unlimited Stamina` e dê dois cliques em **`INSTALL.bat`**. Ele acha o Soulbrandt sozinho, ou pergunta onde está.
 
@@ -77,7 +77,9 @@ No jogo (Soulbrandt 0.2.2, 30 quadros por segundo), cada teste com cerca de 5 se
 
 Com um inimigo lutando, rolar gastou 20 pontos e atacar gastou 25, igual ao jogo sem o mod. Depois de se afastar dele, correr voltou a ficar livre.
 
-**Ainda não testado:** co-op (o mod foi escrito para correr ficar livre só se todos os jogadores tiverem o mod e ninguém estiver em luta), outros chefes além do Phalanx, todas as áreas do jogo, outras taxas de quadros, um jogo inteiro do começo ao fim, e mods que não são nossos.
+**Seamless Co-op:** use a versão 1.0.1 ou mais nova, a mesma para todos; a 1.0.0 podia quebrar a morte e a barra de vida dos chefes para quem hospeda. Correr só fica livre se todos os jogadores tiverem o mod e ninguém estiver em luta.
+
+**Ainda não testado:** uma sessão real de co-op com dois jogadores, outros chefes além do Phalanx, todas as áreas do jogo, outras taxas de quadros, um jogo inteiro do começo ao fim, e mods que não são nossos.
 
 Achou algo estranho? [Abra uma issue](../../issues/new).
 

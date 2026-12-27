@@ -12,7 +12,7 @@ sys.path.insert(0, HERE)
 sys.dont_write_bytecode = True
 import build_mod as builder  # noqa: E402
 
-VERSION = '1.0.0'
+VERSION = '1.0.1'
 NAME = 'Unlimited Stamina Out of Combat'      # the mod's folder
 MOD = 'unlimited-stamina-out-of-combat'
 OLD_NAME, OLD_NOTE, OLD_MOD = 'Free Run', 'free-run.json', 'free-run'      # what this mod was called before 1.0.0
@@ -21,13 +21,13 @@ ORDER = 'load_order.txt'
 # SHA-256 of the files the tested build has. They hold no game data; they tell whether this PC made the same files.
 TESTED = {
     'PS3_GAME/USRDIR/param/gameparam/gameparamna.parambnd.dcx': '88d11dff276b4a68f8909ef99aa6dc9901f64e875d5ab35cbde158853e4ada00',
-    'PS3_GAME/USRDIR/script/m01.luabnd.dcx.sdat': '3a77460fd1362badfdb0794da96ea1a6a15ffb5940207036d0c00738fb0a113f',
-    'PS3_GAME/USRDIR/script/m02.luabnd.dcx.sdat': '215d3de40b2c61389520c32a1cca9a6cab3414d579b0c41b7071afa0b430cd93',
-    'PS3_GAME/USRDIR/script/m03.luabnd.dcx.sdat': 'cfaa5b4d2e7222c77d8f98d42b77060aea180cb1ee40892522b44af13f89aae9',
-    'PS3_GAME/USRDIR/script/m04.luabnd.dcx.sdat': '8ddae00e67a550607656f77ef61369dcd7d95b7071c66b0314bab3539da8a5fc',
-    'PS3_GAME/USRDIR/script/m05.luabnd.dcx.sdat': '349a11f328d460dbf19c8f7a0d2a567ae913905a0bae744cf99f073de8938c9f',
-    'PS3_GAME/USRDIR/script/m06.luabnd.dcx.sdat': 'ba80d7b050b9d15ef5321c6e7526a25c92ddc302e53cd33fbacb21699d781695',
-    'PS3_GAME/USRDIR/script/m08.luabnd.dcx.sdat': '467d442a7b723257cc64a402dc8dbb0ab5f40cb00dd12e03b76ee9b0c51598ee',
+    'PS3_GAME/USRDIR/script/m01.luabnd.dcx.sdat': '653b8543cff02fcb483a967913d5e6afb41f3afb09c3bad3fb0257c72b71b935',
+    'PS3_GAME/USRDIR/script/m02.luabnd.dcx.sdat': 'ad8e93b860c5bfd6e7258c061337b2030601c7acdf56bfded406fa95b69ee8a5',
+    'PS3_GAME/USRDIR/script/m03.luabnd.dcx.sdat': 'a1988a818dc7faff1eff1640139a05439e0a1a1911a446c2fb1255869539c449',
+    'PS3_GAME/USRDIR/script/m04.luabnd.dcx.sdat': '56229a92f98640d43147f6eb0f3a06c019ada2b69b03aefd9a626c66e3081ebc',
+    'PS3_GAME/USRDIR/script/m05.luabnd.dcx.sdat': '60e61799e72a1fb139be40ade50919cf38391ea01398fc32618b78292e932ba1',
+    'PS3_GAME/USRDIR/script/m06.luabnd.dcx.sdat': 'd28b63652dc0e24f7eb1501aa217f47e1dd128896d550fa5be4e0d0cc78ec253',
+    'PS3_GAME/USRDIR/script/m08.luabnd.dcx.sdat': 'd85ef03dc5940b5fc50fe2efbb2ce68a62ac4974b317de9d8c628bd169810950',
 }
 TEXT = {
     'en': {

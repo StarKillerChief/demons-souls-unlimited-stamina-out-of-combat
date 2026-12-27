@@ -11,10 +11,10 @@ if exist "%PY%" (
 where py >nul 2>nul
 if errorlevel 1 (
   echo This is the source code, without the parts that make it run by itself.
-  echo Download "Unlimited-Stamina-Out-of-Combat-1.0.0.zip" from the Releases page of this project instead,
+  echo Download "Unlimited-Stamina-Out-of-Combat-1.0.1.zip" from the Releases page of this project instead,
   echo and extract the whole zip before you start this file.
   echo.
-  echo Este e o codigo-fonte. Baixe "Unlimited-Stamina-Out-of-Combat-1.0.0.zip" na pagina de Releases
+  echo Este e o codigo-fonte. Baixe "Unlimited-Stamina-Out-of-Combat-1.0.1.zip" na pagina de Releases
   echo e extraia o zip inteiro antes de abrir este arquivo.
   goto end
 )

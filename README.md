@@ -36,7 +36,7 @@
 
 **You need** Soulbrandt 0.2.0 or later, already set up with your own copy of the US version of the game (BLUS30443). Nothing else.
 
-1. Download `Unlimited-Stamina-Out-of-Combat-1.0.0.zip` from [Releases](../../releases/latest) and extract **the whole zip**, best into the folder that holds `Soulbrandt.exe`.
+1. Download `Unlimited-Stamina-Out-of-Combat-1.0.1.zip` from [Releases](../../releases/latest) and extract **the whole zip**, best into the folder that holds `Soulbrandt.exe`.
 2. Close Soulbrandt.
 3. Open the folder `Unlimited Stamina` and double-click **`INSTALL.bat`**. It finds Soulbrandt, or asks you for its folder.
 
@@ -77,7 +77,9 @@ In the game (Soulbrandt 0.2.2, 30 frames a second), a sprint of about 5 seconds 
 
 With an enemy fighting you, a roll cost 20 points and an attack 25, the same as without the mod. After getting away from that enemy, running was free again.
 
-**Not tested yet:** co-op (the mod is written so that running is free only if every player has it and nobody is in a fight), bosses other than Phalanx, every area of the game, other frame rates, a whole playthrough, and mods other than ours.
+**Seamless Co-op:** use version 1.0.1 or later, the same for everyone; 1.0.0 could break dying and boss life bars for whoever hosts. Running is free only if every player has the mod and nobody is in a fight.
+
+**Not tested yet:** a real co-op session with two players, bosses other than Phalanx, every area of the game, other frame rates, a whole playthrough, and mods other than ours.
 
 Found something odd? [Open an issue](../../issues/new).
 

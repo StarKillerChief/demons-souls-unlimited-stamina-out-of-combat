@@ -71,8 +71,9 @@ def patch_scripts(b, what='scripts'):
             if n != 1: stop('%s: the root goal looks different' % what)
             d += ours('stamina_ai.lua'); seen.add(k)
         elif k.endswith('.lua') and not k.startswith('top_goal'):
-            d, n = re.subn(rb'proxy:SetBossGauge\(', b'FreeRun_Gauge(proxy,', d); bars += n
-            d = re.sub(rb'proxy:ClearBossGauge\( *\)', b'FreeRun_NoGauge(proxy)', d)
+            # our notice stands in front of the game's own call, which stays as it is: seamless co-op edits these calls
+            d, n = re.subn(rb'proxy:SetBossGauge\(', b'FreeRun_Boss(true); proxy:SetBossGauge(', d); bars += n
+            d = re.sub(rb'proxy:ClearBossGauge\( *\)', b'FreeRun_Boss(false); proxy:ClearBossGauge()', d)
             if k == 'global_event.lua': d = d.rstrip(b'\0') + ours('stamina_event.lua'); seen.add(k)
         out.append((num, name, d))
     if len(seen) != 2: stop('%s: a script this mod needs is missing, found only %s' % (what, sorted(seen)))
